@@ -1,0 +1,14 @@
+*.rar
+*.zip
+*.7z
+*.log
+*.bak
+*.bak_*
+DumpDir/
+*_dump/
+data_old*/
+.DS_Store
+Thumbs.db
+*.sql
+LATEST_MANIFEST.txt
+ROLLBACK.txt
